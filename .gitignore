@@ -1,0 +1,7 @@
+backend/.env
+backend/__pycache__/
+backend/metrics_data/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.DS_Store
